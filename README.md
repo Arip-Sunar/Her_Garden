@@ -7,12 +7,12 @@ Her Garden is a creative, interactive digital garden experience designed to cele
 
 ## Features
 
-- 🌷 **Interactive 3D Garden** — An immersive garden environment.
-- 🌅 **Dynamic Day & Night** — Experience changing lighting and atmospheric transitions.
-- 💗 **Beautiful Animations** — Smooth transitions and visually engaging effects.
-- 🌸 **Floral Aesthetic** — Elegant typography and flower-inspired design.
-- 📱 **Responsive Experience** — Designed to provide an engaging visual experience across screen sizes.
-- 🎨 **Creative Presentation** — A personalized digital garden with a romantic atmosphere.
+- **Interactive 3D Garden** — An immersive garden environment.
+- **Dynamic Day & Night** — Experience changing lighting and atmospheric transitions.
+- **Beautiful Animations** — Smooth transitions and visually engaging effects.
+- **Floral Aesthetic** — Elegant typography and flower-inspired design.
+- **Responsive Experience** — Designed to provide an engaging visual experience across screen sizes.
+- **Creative Presentation** — A personalized digital garden with a romantic atmosphere.
 
 ## 🛠️ Technologies Used
 
